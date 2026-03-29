@@ -167,6 +167,8 @@ function init() {
         const player = getPlayer();
         addMessage(`🌌 Bienvenido de vuelta, <strong>${player.name}</strong> ✨`);
     } else {
+        // Asegurar que la pantalla de bienvenida sea visible para nuevo jugador
+        setWelcomeVisible(true);
         addMessage("🌠 <strong>Eternal Realms</strong><br>Mundo compartido listo. Crea tu guardián para comenzar.", true);
     }
     
